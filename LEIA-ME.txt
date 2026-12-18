@@ -1,5 +1,5 @@
-FIORITTA V2 — PRÉVIA DE TESTES, NÃO USAR PARA VENDAS
-1. Extraia o ZIP. No computador, acesse https://app.netlify.com/drop após entrar na conta. Arraste somente a pasta public para o Drop. Abra a URL HTTPS gerada no Safari. O nome fioritta pode não estar disponível; escolha outro no painel.
+FIORETTA V2 — PRÉVIA DE TESTES, NÃO USAR PARA VENDAS
+1. Extraia o ZIP. No computador, acesse https://app.netlify.com/drop após entrar na conta. Arraste somente a pasta public para o Drop. Abra a URL HTTPS gerada no Safari. O nome fioretta pode não estar disponível; escolha outro no painel.
 2. Teste busca, filtros, coleções, personalização, sacola, cadastro fictício e checkout com retirada. Não há cobrança, conta autenticada, histórico remoto ou frete real. O WhatsApp abre uma mensagem de orçamento demonstrativo para o número informado; não envie pedidos de teste sem desejar.
 3. Para editar: abra /admin.html na URL de teste. Exporte catalog-data.js, substitua public/catalog-data.js e publique novamente na mesma página de deploy. O JSON é apenas referência da estrutura original, não é lido pela loja. O editor não é protegido nem altera dados do servidor.
 4. Próxima fase: usar Supabase Auth (email confirmado, recuperação de senha) e banco Postgres com RLS, papéis de administrador verificados no servidor, catálogo público separado de clientes e custos. Integrar Sheets somente no servidor. Não guardar senha no navegador nem expor chave service_role.

@@ -404,7 +404,7 @@ async function initialize() {
         if (revision !== sessionRevision) return;
         allowed = isAdmin === true;
         if (!allowed) {
-          message('Esta conta não tem acesso ao Fioritta Studio.');
+          message('Esta conta não tem acesso ao Fioretta Studio.');
           renderGate('denied');
           return;
         }

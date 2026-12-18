@@ -1,6 +1,6 @@
-# Fioritta V3
+# Fioretta V3
 
-A loja V3 fica em `/v3/` e o Fioritta Studio em `/v3/studio/`. A loja V2 continua na raiz e o editor local V2 continua em `/admin.html`. O build copia os arquivos da V2 para a pasta publicada.
+A loja V3 fica em `/v3/` e o Fioretta Studio em `/v3/studio/`. A loja V2 continua na raiz e o editor local V2 continua em `/admin.html`. O build copia os arquivos da V2 para a pasta publicada.
 
 ## Desenvolvimento
 
