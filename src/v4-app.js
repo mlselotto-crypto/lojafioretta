@@ -213,7 +213,7 @@ function addressFields(address = {}) {
 
 function orderCard(order) {
   const delivery = order.deliveries;
-  const link = whatsappLink(catalog?.settings.whatsapp, 'Olá! Gostaria de acompanhar o pedido Fioritta ' + order.id + '.');
+  const link = whatsappLink(catalog?.settings.whatsapp, 'Olá! Gostaria de acompanhar o pedido Fioretta ' + order.id + '.');
   return `<details><summary>${e(date(order.created_at))} · ${e(statuses[order.status])} · ${money(order.total_cents)}</summary>
     <p>Pedido ${e(order.id)}</p>
     <ul>${order.order_items.map(i => `<li>${e(i.quantity)} × ${e(i.product_name)} · ${e(i.variant_name)} · ${e(i.collection_name)}

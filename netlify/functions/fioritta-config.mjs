@@ -16,7 +16,7 @@ export default function config(request) {
     }
     return Response.json({ url: endpoint.origin, publishableKey }, { headers });
   } catch {
-    return Response.json({ error: 'A configuração pública da Fioritta está indisponível.' }, {
+    return Response.json({ error: 'A configuração pública da Fioretta está indisponível.' }, {
       status: 503, headers,
     });
   }

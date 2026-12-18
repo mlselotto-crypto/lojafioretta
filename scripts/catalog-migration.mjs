@@ -24,5 +24,5 @@ const statements = [
   ]]),
 ];
 
-process.stdout.write('-- Catálogo original Fioritta. Os preços demonstrativos são omitidos.\nbegin;\n\n' +
+process.stdout.write('-- Catálogo original Fioretta. Os preços demonstrativos são omitidos.\nbegin;\n\n' +
   statements.join('\n\n') + '\n\ncommit;\n');
