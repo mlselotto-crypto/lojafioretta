@@ -22,8 +22,8 @@ npm run build
    - [20261127000200_catalogo_original.sql](supabase/migrations/20261127000200_catalogo_original.sql) importa 13 produtos, incluindo os 4 kits, 13 coleções, 12 estampas e as embalagens. Os preços iniciais ficam vazios. O arquivo pode ser reproduzido com `node scripts/catalog-migration.mjs`.
    - [20261127000300_imagens_studio.sql](supabase/migrations/20261127000300_imagens_studio.sql) cria o bucket público de imagens do catálogo, com envio restrito ao Studio. Use esse bucket apenas para imagens comerciais públicas.
 3. Em **Authentication → Providers → Email**, habilite cadastro por e-mail e **Confirm email**. Em **Authentication → URL Configuration**, configure a URL base do site para o ambiente que está preparando. Adicione as duas URLs exatas de retorno para cada domínio aprovado. Para o site informado, são:
-   - `https://lojafioritta.netlify.app/v3/`
-   - `https://lojafioritta.netlify.app/v3/?redefinir=1`
+   - `https://lojafioretta.netlify.app/v3/`
+   - `https://lojafioretta.netlify.app/v3/?redefinir=1`
 
    Para revisar um Deploy Preview, use o hostname exato dele nas mesmas rotas. Se houver template de e-mail personalizado, verifique se confirmação e recuperação usam o link de confirmação do Supabase que respeita o redirecionamento solicitado. Configure SMTP para o envio no ambiente de implantação.
 4. Cadastre a conta administrativa pela V3 e confirme o e-mail. Em **Authentication → Users**, localize a conta e copie seu **UUID**. Abra [autorizar.sql](supabase/admin/autorizar.sql) no SQL Editor, substitua o UUID de exemplo e execute. A confirmação é verificada pelo próprio script. Faça login em `/v3/studio/`. Para revogar o acesso, remova pelo SQL Editor a linha correspondente ao UUID em `public.administrators`. Não há promoção por cadastro, metadados ou formulário.
